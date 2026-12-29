@@ -208,3 +208,26 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
     }
 
 }
+
+
+
+
+/* ADAPTACION DE LA PAGINA DE PRODUCTO PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .detalle-producto {
+        padding: 15px;
+    }
+
+    .contenedor-presentaciones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta-presentacion {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
