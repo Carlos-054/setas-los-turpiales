@@ -177,6 +177,12 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
 
 
 
+/* Justificar la alineación del texto de los párrafos */
+.texto-justificado {
+    text-align: justify;
+}
+
+
 
 
 
