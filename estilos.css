@@ -1,0 +1,168 @@
+
+/* 1. Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f5f0;
+    color: #333333;
+}
+
+/* 2. Encabezado */
+
+header {
+    background-color: #254d3b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+    letter-spacing: 4px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* 3. Menú de navegación */
+
+nav {
+    background-color: #183629;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c8dfb5;
+}
+
+/* 4. Contenido principal */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #254d3b;
+}
+
+/* 5. Pie de página */
+
+footer {
+    background-color: #183629;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+
+
+
+
+
+
+
+/* Hay tres instrucciones especialmente importantes:
+- display: flex: organiza las tarjetas en una fila cuando hay espacio.
+- gap: 25px: establece una separación entre tarjetas.
+- flex-wrap: wrap: permite que las tarjetas pasen a otra fila cuando no caben.
+Y una instrucción fundamental para las fotografías:
+object-fit: cover;
+
+
+Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque puede recortar una parte de la imagen.*/
+
+
+
+
+
+
+
+/* CONTENEDOR DE PRODUCTOS */
+
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* TARJETAS */
+
+.producto {
+    background-color: #f5f5f0;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+}
+
+/* FOTOGRAFIAS */
+
+.producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* TITULOS */
+
+.producto h3 {
+    color: #254d3b;
+    font-size: 21px;
+}
+
+/* DESCRIPCIONES */
+
+.producto p {
+    line-height: 1.6;
+}
+
+
+
+
+
+/* ADAPTACION PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .producto {
+        width: 100%;
+    }
+
+}
