@@ -275,3 +275,151 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
     }
 
 }
+
+
+
+
+/* ========================================
+   FORMULARIO DE PEDIDOS
+   SETAS LOS TURPIALES
+======================================== */
+
+/* CONTENEDOR PRINCIPAL DEL FORMULARIO */
+
+#formulario-pedido {
+
+    max-width: 450px;           /* Ancho máximo del formulario */
+
+    margin: 30px auto;           /* Centra el formulario horizontalmente */
+
+    padding: 25px;               /* Espacio interior */
+
+    background-color: #183629;   /* Fondo verde oscuro */
+
+    border-radius: 12px;         /* Esquinas redondeadas */
+
+    color: #F8F7F3;              /* Color general de las letras */
+
+    box-sizing: border-box;      /* Evita desbordamientos de tamaño */
+}
+
+
+/* TITULO DE LA SECCION */
+
+#pedidos h2 {
+
+    text-align: center;          /* Centra el título */
+
+    color: #254D3B;              /* Color verde oscuro */
+
+    margin-bottom: 25px;         /* Espacio debajo del título */
+}
+
+
+/* ETIQUETAS DE LOS CAMPOS */
+
+#formulario-pedido label {
+
+    display: block;              /* Cada etiqueta ocupa una línea */
+
+    margin-top: 15px;             /* Separación superior */
+
+    margin-bottom: 5px;           /* Separación del campo */
+
+    font-weight: bold;            /* Texto en negrita */
+
+    color: #F8F7F3;               /* Color marfil */
+}
+
+
+/* CAMPOS DE TEXTO Y NUMEROS */
+
+#formulario-pedido input {
+
+    width: 100%;                  /* Ocupa todo el ancho disponible */
+
+    padding: 10px;                /* Espacio interior */
+
+    margin-top: 5px;              /* Separación superior */
+
+    border: 1px solid #D5D5D5;    /* Borde gris claro */
+
+    border-radius: 6px;           /* Esquinas redondeadas */
+
+    font-size: 16px;              /* Tamaño de letra */
+
+    box-sizing: border-box;       /* Mantiene el ancho dentro del contenedor */
+}
+
+
+/* LISTA DESPLEGABLE DE PRODUCTOS */
+
+#formulario-pedido select {
+
+    width: 100%;                  /* Ocupa todo el ancho */
+
+    padding: 10px;                /* Espacio interior */
+
+    margin-top: 5px;              /* Separación superior */
+
+    border-radius: 6px;           /* Esquinas redondeadas */
+
+    border: 1px solid #D5D5D5;    /* Borde gris */
+
+    font-size: 16px;              /* Tamaño de letra */
+
+    box-sizing: border-box;       /* Evita desbordamientos */
+}
+
+
+/* BOTON DE ENVIAR PEDIDO */
+
+#formulario-pedido button {
+
+    width: 100%;                  /* Ocupa todo el ancho */
+
+    padding: 12px;                /* Altura y espacio interior */
+
+    margin-top: 25px;             /* Separación superior */
+
+    background-color: #E8B65A;    /* Fondo dorado */
+
+    color: #183629;               /* Texto verde oscuro */
+
+    border: none;                 /* Elimina el borde */
+
+    border-radius: 6px;           /* Esquinas redondeadas */
+
+    font-size: 16px;              /* Tamaño del texto */
+
+    font-weight: bold;            /* Texto en negrita */
+
+    cursor: pointer;              /* Cambia el cursor al pasar */
+}
+
+
+/* EFECTO AL PASAR EL MOUSE POR EL BOTON */
+
+#formulario-pedido button:hover {
+
+    background-color: #D99A32;    /* Dorado más intenso */
+
+    color: white;                 /* Texto blanco */
+
+    transition: 0.3s;             /* Transición suave */
+}
+
+
+/* ADAPTACION PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    #formulario-pedido {
+
+        width: 95%;                /* Se adapta al celular */
+
+        padding: 20px;             /* Reduce el espacio interior */
+
+    }
+
+}
