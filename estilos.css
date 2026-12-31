@@ -15,8 +15,8 @@ body {
 /* 2. Encabezado */
 
 header {
-    background-color: #254d3b;
-    color: white;
+    background-color: #F8F7F3;
+    color: #254d3b;
     text-align: center;
     padding: 45px 20px;
 }
@@ -114,12 +114,17 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
 /* TARJETAS */
 
 .producto {
-    background-color: #f5f5f0;
+    background-color: #183629;
     width: 300px;
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
     padding: 15px;
+    color: #F8F7F3; /* Color general de las letras */
+}
+
+.producto h3 {
+    color: #E8B65A !important;
 }
 
 /* CONTENEDOR DE RECETAS */
@@ -131,17 +136,19 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
     flex-wrap: wrap;
 }
 
-
-
 .receta {
-    background-color: #f5f5f0;
+    background-color: #183629;
     width: 300px;
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
     padding: 15px;
+    color: #F8F7F3; /* Color general de las letras */
 }
 
+.receta h3 {
+    color: #E8B65A;
+}
 
 
 
@@ -171,7 +178,7 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
 /* TITULOS */
 
 .producto h3 {
-    color: #254d3b;
+    color: #E8B65A;
     font-size: 21px;
 }
 
