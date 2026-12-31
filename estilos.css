@@ -423,3 +423,30 @@ Hace que la fotografía ocupe el espacio establecido sin deformarse, aunque pued
     }
 
 }
+
+
+
+/* PRECIO UNITARIO Y TOTAL */
+
+#formulario-pedido #precio-unitario,
+#formulario-pedido #total {
+
+    background-color: #E8EDE8;
+
+    color: #183629;
+
+    font-weight: bold;
+
+    font-size: 17px;
+
+}
+
+/* RESALTAR EL TOTAL DEL PEDIDO */
+
+#formulario-pedido #total {
+
+    border: 2px solid #E8B65A;
+
+    font-size: 20px;
+
+}

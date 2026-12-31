@@ -99,7 +99,10 @@
 
             <p class="texto-justificado">
                 Pleurotus ostreatus. su carne blanca es gruesa, firme y tierna.
-                Ofrece un sabor suave y umami que absorbe bien salsas y especias.
+                Ofrece un sabor suave y umami que absorbe bien salsas y especias.<br><br>
+
+                <strong>libra (500 g):       $16.000</strong><br>
+                <strong>1/2 libras (250 g):  $10.000</strong>
             </p>
 
         </article>
@@ -120,7 +123,10 @@
             <p class="texto-justificado">
                 Pleurotus djamor. Orellana de color rosa,
                 valorada en cocina por su sabor umami y textura carnosa,
-                con un toque que recuerda a mariscos y tocino.
+                con un toque que recuerda a mariscos y tocino.<br><br>
+
+                <strong>libra (500 g):       $20.000</strong><br>
+                <strong>1/2 libras (250 g):  $13.000</strong>
             </p>
 
         </article>
@@ -141,7 +147,7 @@
 
                 <article class="receta">
 
-                    <a href="orellanas-rosadas.html">
+                    <a href="recetas.html">
                         <img src="imagenes/orellana con ajo y perejil.png"
                             alt="Orellanas salteadas con ajo y perejil">
                     </a>
@@ -162,6 +168,7 @@
 
         <section id="pedidos">
 
+
             <h2>Solicita tus orellanas</h2>
 
             <form id="formulario-pedido">
@@ -172,23 +179,49 @@
                 <label>Teléfono:</label>
                 <input type="tel" id="telefono" required><br><br>
 
+
+                <!-- SELECCIONAR PRODUCTO -->
+
                 <label>Producto:</label>
                 <select id="producto">
-                    <option value="Orellanas frescas">
-                        Orellanas frescas
+
+                    <option value="Orellanas frescas de 500g" data-precio="16000">
+                        Orellanas frescas - $16.000 / 500g
                     </option>
 
-                    <option value="Orellanas rosadas">
-                        Orellanas rosadas
+                    <option value="Orellanas rosadas de 500g" data-precio="20000">
+                        Orellanas rosadas - $20.000 / 500g
                     </option>
+
+                    <option value="Orellanas frescas de 250g" data-precio="10000">
+                        Orellanas frescas - $10.000 / 250g
+                    </option>
+
+                    <option value="Orellanas rosadas de 250g" data-precio="13000">
+                        Orellanas rosadas - $13.000 / 500g
+                    </option>
+
                 </select><br><br>
 
-                <label>Cantidad:</label>
-                <input type="number" id="cantidad"
-                    min="1" required><br><br>
+
+                <!-- MOSTRAR PRECIO UNITARIO -->
+                <label>Precio por libra (500g):</label>
+                <input type="text" id="precio-unitario" readonly><br><br>
+
+
+
+                <!-- CANTIDAD SOLICITADA -->
+                <label>Cantidad (gramos):</label>
+                <input type="number" id="cantidad" min="1" value="1" required><br><br>
+
+
+                <!-- TOTAL DEL PEDIDO -->
+                <label>Total del pedido:</label>
+                <input type="text" id="total" readonly>
+
 
                 <button type="submit">
-                    Enviar pedido
+                    Enviar pedido a Whatsapp
                 </button>
 
             </form>
